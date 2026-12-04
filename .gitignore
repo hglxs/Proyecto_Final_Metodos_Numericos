@@ -1,3 +1,14 @@
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
 .venv/
-.datos/
-.pycache/
+venv/
+env/
+
+# Archivos de sistema y editores
+.DS_Store
+.vscode/
+.idea/
